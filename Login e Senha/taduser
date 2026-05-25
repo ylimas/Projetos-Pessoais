@@ -1,1 +1,44 @@
+#Sistema de login e cadastro
+
+
+
+#PRNCIPAIS OPERAÇÕES: CRUD de Perfil, login, autenticação do login, redefinir senha.
+
+
+#------------------------------Criar---------------------------
+def new_user(nome, email, senha):
+
+
+#criando os dic
+	taduser = {"nome":"", "email":"", "senha":""}
+
+
+#processando os dados
+	taduser['nome'] = str(nome)
+	taduser['email'] = str(email)
+	taduser['senha'] = str(senha)
+
+
+#saída
+	return taduser
+
+
+#------------------------------Leitura---------------------------
+def getNome(taduser):
+
+	return taduser["nome"]
+
+def getEmail(taduser):
+
+	return taduser["email"]
+
+def getSenha(taduser):
+
+	return taduser["senha"]
+
+#------------------------------Atualizar---------------------------
+
+
+
+
 
