@@ -6,16 +6,15 @@
 
 
 #------------------------------Criar---------------------------
-def new_user(nome, email, senha):
+def new_user(user, senha):
 
 
 #criando os dic
-	taduser = {"nome":"", "email":"", "senha":""}
+	taduser = {"user":"", "senha":""}
 
 
 #processando os dados
-	taduser['nome'] = str(nome)
-	taduser['email'] = str(email)
+	taduser['user'] = str(user)
 	taduser['senha'] = str(senha)
 
 
@@ -24,13 +23,9 @@ def new_user(nome, email, senha):
 
 
 #------------------------------Leitura---------------------------
-def getNome(taduser):
+def getUser(taduser):
 
-	return taduser["nome"]
-
-def getEmail(taduser):
-
-	return taduser["email"]
+	return taduser["user"]
 
 def getSenha(taduser):
 
@@ -39,6 +34,6 @@ def getSenha(taduser):
 #------------------------------Atualizar---------------------------
 
 
-
+def updateUser(taduser)
 
 
